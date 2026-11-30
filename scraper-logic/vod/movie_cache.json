@@ -158276,5 +158276,99 @@
     "The Darjeeling Limited (2007) BluRay 1080p DTS-HD MA 5 1 AVC REMUX-FraMeSToR": null,
     "The Darkest Hour (2011) 1080p DSNP WEB-DL DDP5 1 H 264-GPRS": null,
     "The Last Black Man in San Francisco (2019) 1080p BluRay REMUX AVC DTS-HD MA 5 1-EPSiLON": null,
-    "The Toxic Avenger Part II (1989) 1080p BluRay REMUX AVC FLAC 2 0-MonkeyBoy": null
+    "The Toxic Avenger Part II (1989) 1080p BluRay REMUX AVC FLAC 2 0-MonkeyBoy": null,
+    "Batman The Long Halloween, Part Two (2021) 1080p Bluray REMUX AVC DTS-HD MA 5 1-4K4U": null,
+    "The Chronicles of Riddick (2004) NORDiC Director's Cut 1080p REMUX BluRay AVC DTS-HD MA 5 1-NorTekst": null,
+    "The Girl Who Kicked the Hornets Nest (2009) Extended BluRay 1080p AVC DTS-HD MA 5 1 REMUX-FraMeSToR": null,
+    "The Girl Who Played With Fire (2009) Extended BluRay 1080p AVC DTS-HD MA 5 1 REMUX-FraMeSToR": null,
+    "The Girl With The Dragon Tattoo (2009) Extended BluRay 1080p AVC DTS-HD MA 5 1 REMUX-FraMeSToR": null,
+    "The Good the Bad and the Ugly (1966) International Cut 1080p Blu-ray Remux AVC FLAC1 0-CiNEPHiLES": null,
+    "The Hangover II (2011) BluRay REMUX AVC DTS-HD MA 5 1": null,
+    "The Hobbit The Desolation Of Smaug (2013) REMASTERED  1080p BluRay REMUX AC-3 TrueHD7 1 Atmos + Multi AVC-PiR8": {
+        "adult": false,
+        "backdrop_path": "/5ZYxL6k4ZHrEmrFvmY4HZVzerxG.jpg",
+        "belongs_to_collection": {
+            "id": 121938,
+            "name": "The Hobbit Collection",
+            "poster_path": "/hQghXOjSS2xfzx9XnMyZqt8brCF.jpg",
+            "backdrop_path": "/7wO7MSnP5UcwR2cTHdJFF1vP4Ie.jpg"
+        },
+        "budget": 250000000,
+        "genres": [
+            {
+                "id": 14,
+                "name": "Fantasy"
+            },
+            {
+                "id": 12,
+                "name": "Adventure"
+            },
+            {
+                "id": 28,
+                "name": "Action"
+            }
+        ],
+        "homepage": "http://www.thehobbit.com/",
+        "id": 57158,
+        "imdb_id": "tt1170358",
+        "origin_country": [
+            "US"
+        ],
+        "original_language": "en",
+        "original_title": "The Hobbit: The Desolation of Smaug",
+        "overview": "The Dwarves, Bilbo and Gandalf have successfully escaped the Misty Mountains, and Bilbo has gained the One Ring. They all continue their journey to get their gold back from the Dragon, Smaug.",
+        "popularity": 17.048,
+        "poster_path": "/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg",
+        "production_companies": [
+            {
+                "id": 12,
+                "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+                "name": "New Line Cinema",
+                "origin_country": "US"
+            },
+            {
+                "id": 21,
+                "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+                "name": "Metro-Goldwyn-Mayer",
+                "origin_country": "US"
+            },
+            {
+                "id": 11,
+                "logo_path": "/n42uXHNMci0DCVhsBmdOoIx7gEh.png",
+                "name": "WingNut Films",
+                "origin_country": "NZ"
+            }
+        ],
+        "production_countries": [
+            {
+                "iso_3166_1": "NZ",
+                "name": "New Zealand"
+            },
+            {
+                "iso_3166_1": "US",
+                "name": "United States"
+            }
+        ],
+        "release_date": "2013-12-11",
+        "revenue": 958400000,
+        "runtime": 161,
+        "softcore": false,
+        "spoken_languages": [
+            {
+                "english_name": "English",
+                "iso_639_1": "en",
+                "name": "English"
+            }
+        ],
+        "status": "Released",
+        "tagline": "Beyond darkness... beyond desolation... lies the greatest danger of all.",
+        "title": "The Hobbit: The Desolation of Smaug",
+        "video": false,
+        "vote_average": 7.58,
+        "vote_count": 14874
+    },
+    "The Last Duel (2021) BluRay 1080p REMUX AVC DTS-HD MA 7 1-LEGi0N": null,
+    "Train to Busan (2016) PROPER BluRay 1080p TrueHD Atmos 7 1 AVC HYBRID REMUX-FraMeSToR": null,
+    "We Own the Night (2007) BluRay 1080p TrueHD 5 1 AVC REMUX-FraMeSToR": null,
+    "Wizards (1977) BluRay 1080p DTS-HD MA 5 1 AVC REMUX-FraMeSToR": null
 }
