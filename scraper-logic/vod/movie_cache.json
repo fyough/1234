@@ -158377,5 +158377,421 @@
     "Sucker Punch (2011) {edition-Extended Cut} 1080p MA WEB-DL DTS-HD MA 5 1 x264-FLUX": null,
     "Sucker Punch (2011) {edition-Theatrical Cut} 1080p BluRay REMUX AVC DTS-HD MA 5.1-TRiToN": null,
     "The Frighteners (1996) {edition-Director's Cut} Repack 1080p Blu-ray Remux AVC DTS-HD MA 5.1 - KRaLiMaRKo": null,
-    "The Frighteners (1996) {edition-Theatrical Cut} 1080p Blu-ray Remux AVC DTS-HD MA 5.1 - KRaLiMaRKo": null
+    "The Frighteners (1996) {edition-Theatrical Cut} 1080p Blu-ray Remux AVC DTS-HD MA 5.1 - KRaLiMaRKo": null,
+    "Alien (1979) {edition-Director's Cut}": {
+        "adult": false,
+        "backdrop_path": "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+        "belongs_to_collection": {
+            "id": 8091,
+            "name": "Alien Collection",
+            "poster_path": "/gWFHIY77cRVoBRGERwMHqpD27gc.jpg",
+            "backdrop_path": "/6X42JnSMdo3dPAswOHUuvebdTq7.jpg"
+        },
+        "budget": 18500000,
+        "genres": [
+            {
+                "id": 28,
+                "name": "Action"
+            },
+            {
+                "id": 53,
+                "name": "Thriller"
+            },
+            {
+                "id": 878,
+                "name": "Science Fiction"
+            }
+        ],
+        "homepage": "https://www.20thcenturystudios.com/movies/aliens",
+        "id": 679,
+        "imdb_id": "tt0090605",
+        "origin_country": [
+            "US"
+        ],
+        "original_language": "en",
+        "original_title": "Aliens",
+        "overview": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
+        "popularity": 18.3216,
+        "poster_path": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+        "production_companies": [
+            {
+                "id": 396,
+                "logo_path": "/5iNXO7nAiSsms7ur1Qy2UwuwcDP.png",
+                "name": "SLM Production Group",
+                "origin_country": "US"
+            },
+            {
+                "id": 25,
+                "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+                "name": "20th Century Fox",
+                "origin_country": "US"
+            },
+            {
+                "id": 401,
+                "logo_path": "/t7mM3DvQ9MwDT3YzMCBrkWpWiiz.png",
+                "name": "Brandywine Productions",
+                "origin_country": "US"
+            }
+        ],
+        "production_countries": [
+            {
+                "iso_3166_1": "US",
+                "name": "United States"
+            }
+        ],
+        "release_date": "1986-07-18",
+        "revenue": 183316455,
+        "runtime": 137,
+        "softcore": false,
+        "spoken_languages": [
+            {
+                "english_name": "English",
+                "iso_639_1": "en",
+                "name": "English"
+            }
+        ],
+        "status": "Released",
+        "tagline": "This time it's war.",
+        "title": "Aliens",
+        "video": false,
+        "vote_average": 7.97,
+        "vote_count": 11493
+    },
+    "Alien (1979) {edition-Theatrical Cut}": null,
+    "Alien Resurrection (1997) {edition-Extended Cut} AVC.DTS-HD.MA.5.1-KRaLiMaRKo": null,
+    "Aliens (1986) {edition-Special Edition}": {
+        "adult": false,
+        "backdrop_path": "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+        "belongs_to_collection": {
+            "id": 8091,
+            "name": "Alien Collection",
+            "poster_path": "/gWFHIY77cRVoBRGERwMHqpD27gc.jpg",
+            "backdrop_path": "/6X42JnSMdo3dPAswOHUuvebdTq7.jpg"
+        },
+        "budget": 18500000,
+        "genres": [
+            {
+                "id": 28,
+                "name": "Action"
+            },
+            {
+                "id": 53,
+                "name": "Thriller"
+            },
+            {
+                "id": 878,
+                "name": "Science Fiction"
+            }
+        ],
+        "homepage": "https://www.20thcenturystudios.com/movies/aliens",
+        "id": 679,
+        "imdb_id": "tt0090605",
+        "origin_country": [
+            "US"
+        ],
+        "original_language": "en",
+        "original_title": "Aliens",
+        "overview": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
+        "popularity": 18.3216,
+        "poster_path": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+        "production_companies": [
+            {
+                "id": 396,
+                "logo_path": "/5iNXO7nAiSsms7ur1Qy2UwuwcDP.png",
+                "name": "SLM Production Group",
+                "origin_country": "US"
+            },
+            {
+                "id": 25,
+                "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+                "name": "20th Century Fox",
+                "origin_country": "US"
+            },
+            {
+                "id": 401,
+                "logo_path": "/t7mM3DvQ9MwDT3YzMCBrkWpWiiz.png",
+                "name": "Brandywine Productions",
+                "origin_country": "US"
+            }
+        ],
+        "production_countries": [
+            {
+                "iso_3166_1": "US",
+                "name": "United States"
+            }
+        ],
+        "release_date": "1986-07-18",
+        "revenue": 183316455,
+        "runtime": 137,
+        "softcore": false,
+        "spoken_languages": [
+            {
+                "english_name": "English",
+                "iso_639_1": "en",
+                "name": "English"
+            }
+        ],
+        "status": "Released",
+        "tagline": "This time it's war.",
+        "title": "Aliens",
+        "video": false,
+        "vote_average": 7.97,
+        "vote_count": 11493
+    },
+    "Aliens (1986) {edition-Theatrical Edition}": null,
+    "Alien\u00b3 (1992) {edition-Assembly Cut}": {
+        "adult": false,
+        "backdrop_path": "/mqmQWkg8djY2G7v2xTmW9csE3K.jpg",
+        "belongs_to_collection": {
+            "id": 8091,
+            "name": "Alien Collection",
+            "poster_path": "/gWFHIY77cRVoBRGERwMHqpD27gc.jpg",
+            "backdrop_path": "/6X42JnSMdo3dPAswOHUuvebdTq7.jpg"
+        },
+        "budget": 50000000,
+        "genres": [
+            {
+                "id": 878,
+                "name": "Science Fiction"
+            },
+            {
+                "id": 28,
+                "name": "Action"
+            },
+            {
+                "id": 27,
+                "name": "Horror"
+            }
+        ],
+        "homepage": "https://www.20thcenturystudios.com/movies/alien-3",
+        "id": 8077,
+        "imdb_id": "tt0103644",
+        "origin_country": [
+            "US"
+        ],
+        "original_language": "en",
+        "original_title": "Alien\u00b3",
+        "overview": "After escaping with Newt and Hicks from the alien planet, Ripley crash lands on Fiorina 161, a prison planet and host to a correctional facility. Unfortunately, although Newt and Hicks do not survive the crash, a more unwelcome visitor does. The prison does not allow weapons of any kind, and with aid being a long time away, the prisoners must simply survive in any way they can.",
+        "popularity": 11.2423,
+        "poster_path": "/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+        "production_companies": [
+            {
+                "id": 25,
+                "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+                "name": "20th Century Fox",
+                "origin_country": "US"
+            },
+            {
+                "id": 401,
+                "logo_path": "/t7mM3DvQ9MwDT3YzMCBrkWpWiiz.png",
+                "name": "Brandywine Productions",
+                "origin_country": "US"
+            }
+        ],
+        "production_countries": [
+            {
+                "iso_3166_1": "US",
+                "name": "United States"
+            }
+        ],
+        "release_date": "1992-05-22",
+        "revenue": 159773545,
+        "runtime": 114,
+        "softcore": false,
+        "spoken_languages": [
+            {
+                "english_name": "English",
+                "iso_639_1": "en",
+                "name": "English"
+            }
+        ],
+        "status": "Released",
+        "tagline": "3 times the suspense. 3 times the danger. 3 times the terror",
+        "title": "Alien\u00b3",
+        "video": false,
+        "vote_average": 6.391,
+        "vote_count": 6787
+    },
+    "Alien\u00b3 (1992) {edition-Theatrical Cut}": null,
+    "Argo (2012) {edition-Extended Cut}": null,
+    "Battle Royale (2000) {edition-Director's Cut}": null,
+    "Battle Royale (2000) {edition-Theatrical Cut}": null,
+    "Daredevil (2003) {edition-Director's Cut}": null,
+    "Das Boot (1981) {edition-Director's Cut}": null,
+    "Elektra (2005) {edition-Director's Cut}": null,
+    "Elektra (2005) {edition-Theatrical Cut}": null,
+    "Little Shop of Horrors (1986) {edition-Director's Cut}": null,
+    "Suicide Squad (2016) {edition-Extended Cut}": null,
+    "The Cell (2000) {edition-Director's Cut} 1080p Blu-ray Remux AVC DTS-HD MA 5.1 - KRaLiMaRKo": null,
+    "The Da Vinci Code (2006) {edition-Extended Cut}": null,
+    "The Da Vinci Code (2006) {edition-Theatrical Cut}": null,
+    "The Hobbit An Unexpected Journey (2012) {edition-Extended Cut}": {
+        "adult": false,
+        "backdrop_path": "/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
+        "belongs_to_collection": {
+            "id": 121938,
+            "name": "The Hobbit Collection",
+            "poster_path": "/hQghXOjSS2xfzx9XnMyZqt8brCF.jpg",
+            "backdrop_path": "/7wO7MSnP5UcwR2cTHdJFF1vP4Ie.jpg"
+        },
+        "budget": 250000000,
+        "genres": [
+            {
+                "id": 12,
+                "name": "Adventure"
+            },
+            {
+                "id": 14,
+                "name": "Fantasy"
+            },
+            {
+                "id": 28,
+                "name": "Action"
+            }
+        ],
+        "homepage": "http://www.thehobbit.com/",
+        "id": 49051,
+        "imdb_id": "tt0903624",
+        "origin_country": [
+            "US"
+        ],
+        "original_language": "en",
+        "original_title": "The Hobbit: An Unexpected Journey",
+        "overview": "Bilbo Baggins, a hobbit enjoying his quiet life, is swept into an epic quest by Gandalf the Grey and thirteen dwarves who seek to reclaim their mountain home from Smaug, the dragon.",
+        "popularity": 24.36,
+        "poster_path": "/yHA9Fc37VmpUA5UncTxxo3rTGVA.jpg",
+        "production_companies": [
+            {
+                "id": 12,
+                "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+                "name": "New Line Cinema",
+                "origin_country": "US"
+            },
+            {
+                "id": 21,
+                "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+                "name": "Metro-Goldwyn-Mayer",
+                "origin_country": "US"
+            },
+            {
+                "id": 11,
+                "logo_path": "/n42uXHNMci0DCVhsBmdOoIx7gEh.png",
+                "name": "WingNut Films",
+                "origin_country": "NZ"
+            }
+        ],
+        "production_countries": [
+            {
+                "iso_3166_1": "NZ",
+                "name": "New Zealand"
+            },
+            {
+                "iso_3166_1": "US",
+                "name": "United States"
+            }
+        ],
+        "release_date": "2012-12-12",
+        "revenue": 1021103568,
+        "runtime": 169,
+        "softcore": false,
+        "spoken_languages": [
+            {
+                "english_name": "English",
+                "iso_639_1": "en",
+                "name": "English"
+            }
+        ],
+        "status": "Released",
+        "tagline": "From the smallest beginnings come the greatest legends.",
+        "title": "The Hobbit: An Unexpected Journey",
+        "video": false,
+        "vote_average": 7.391,
+        "vote_count": 20475
+    },
+    "The Hobbit The Battle of the Five Armies (2014) {edition-Extended Cut}": {
+        "adult": false,
+        "backdrop_path": "/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+        "belongs_to_collection": {
+            "id": 121938,
+            "name": "The Hobbit Collection",
+            "poster_path": "/hQghXOjSS2xfzx9XnMyZqt8brCF.jpg",
+            "backdrop_path": "/7wO7MSnP5UcwR2cTHdJFF1vP4Ie.jpg"
+        },
+        "budget": 250000000,
+        "genres": [
+            {
+                "id": 28,
+                "name": "Action"
+            },
+            {
+                "id": 12,
+                "name": "Adventure"
+            },
+            {
+                "id": 14,
+                "name": "Fantasy"
+            }
+        ],
+        "homepage": "https://www.warnerbros.com/movies/hobbit-battle-five-armies/",
+        "id": 122917,
+        "imdb_id": "tt2310332",
+        "origin_country": [
+            "NZ"
+        ],
+        "original_language": "en",
+        "original_title": "The Hobbit: The Battle of the Five Armies",
+        "overview": "Following Smaug's attack on Laketown, Bilbo and the dwarves try to defend Erebor's mountain of treasure from others who claim it: the men of the ruined Laketown and the elves of Mirkwood. Meanwhile an army of Orcs led by Azog the Defiler is marching on Erebor, fueled by the rise of the dark lord Sauron. Dwarves, elves and men must unite, and the hope for Middle-Earth falls into Bilbo's hands.",
+        "popularity": 26.4804,
+        "poster_path": "/xT98tLqatZPQApyRmlPL12LtiWp.jpg",
+        "production_companies": [
+            {
+                "id": 12,
+                "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+                "name": "New Line Cinema",
+                "origin_country": "US"
+            },
+            {
+                "id": 21,
+                "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+                "name": "Metro-Goldwyn-Mayer",
+                "origin_country": "US"
+            },
+            {
+                "id": 11,
+                "logo_path": "/n42uXHNMci0DCVhsBmdOoIx7gEh.png",
+                "name": "WingNut Films",
+                "origin_country": "NZ"
+            }
+        ],
+        "production_countries": [
+            {
+                "iso_3166_1": "NZ",
+                "name": "New Zealand"
+            },
+            {
+                "iso_3166_1": "US",
+                "name": "United States"
+            }
+        ],
+        "release_date": "2014-12-10",
+        "revenue": 956019788,
+        "runtime": 144,
+        "softcore": false,
+        "spoken_languages": [
+            {
+                "english_name": "English",
+                "iso_639_1": "en",
+                "name": "English"
+            }
+        ],
+        "status": "Released",
+        "tagline": "Will you follow me... one last time?",
+        "title": "The Hobbit: The Battle of the Five Armies",
+        "video": false,
+        "vote_average": 7.342,
+        "vote_count": 16110
+    },
+    "The Shining (1980) {edition-International Cut}": null,
+    "The Shining (1980) {edition-US Cut}": null,
+    "X-Men Days of Future Past (2014) {edition-The Rogue Cut} BluRay.1080p.DTS-HD.MA.7.1.AVC.REMUX-FraMeSToR": null
 }
