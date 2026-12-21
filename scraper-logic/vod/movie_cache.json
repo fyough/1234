@@ -158793,5 +158793,117 @@
     },
     "The Shining (1980) {edition-International Cut}": null,
     "The Shining (1980) {edition-US Cut}": null,
-    "X-Men Days of Future Past (2014) {edition-The Rogue Cut} BluRay.1080p.DTS-HD.MA.7.1.AVC.REMUX-FraMeSToR": null
+    "X-Men Days of Future Past (2014) {edition-The Rogue Cut} BluRay.1080p.DTS-HD.MA.7.1.AVC.REMUX-FraMeSToR": null,
+    "Air (2023) 1080p AMZN WEB-DL DDP 5 1 H 264-PiRaTeS": null,
+    "American Fiction (2023) 1080p BluRay REMUX AVC DTS-HD MA 5 1-TRiToN": null,
+    "Anora (2024) 1080p Blu-ray Remux AVC DTS-HD MA 5 1-CiNEPHiLES": null,
+    "Avatar Aang The Last Airbender (2026) 1080p.ATV.WEB-DL.DDP5.1.Atmos.H.264-FLUX": null,
+    "Boiling Point (2021) BluRay 1080p DTS-HD MA 5 1 AVC REMUX-FraMeSToR": null,
+    "Bugonia (2025) BluRay 1080p TrueHD Atmos 7 1 AVC REMUX-FraMeSToR": null,
+    "Bullet Train (2022) BluRay 1080p TrueHD Atmos 7 1 AVC HYBRID REMUX-FraMeSToR": null,
+    "Conclave (2024) 1080p BluRay REMUX AVC DTS-HD-MA 5 1-UnKn0wn": null,
+    "Flow (2024) BluRay 1080p DTS-HD MA 5 1 AVC HYBRID REMUX-FraMeSToR": null,
+    "Guardians of the Galaxy Vol. 3 (2023) 1080p BluRay x265-YAWNTiC": null,
+    "Hamnet (2025) BluRay 1080p TrueHD Atmos 7 1 AVC REMUX-FraMeSToR": null,
+    "Inside Out 2 (2024) 1080p BluRay DDP7 1 x264-ZoroSenpai": null,
+    "John Wick Chapter 4 (2023) BluRay 1080p DDP 5 1 x264-hallowed": null,
+    "Luca (2021) BluRay 1080p TrueHD Atmos 7 1 AVC HYBRID REMUX-FraMeSToR": null,
+    "Marty Supreme (2025) 1080p BluRay REMUX AVC TrueHD 7 1 Atmos-d3g": null,
+    "Nimona (2023) 1080p NF WEB-DL DDP5 1 Atmos H 264-FLUX": null,
+    "No Other Choice (2025) Extended Edition 1080p Blu-ray Remux AVC TrueHD Atmos 7 1-CiNEPHiLES": null,
+    "One Battle After Another (2025) BluRay 1080p TrueHD Atmos 7 1 AVC REMUX-FraMeSToR": null,
+    "Oppenheimer (2023) 1080p BluRay REMUX AVC DTS-HD-MA 5 1-UnKn0wn": null,
+    "Past Lives (2023) REPACK 1080p Blu-ray Remux AVC DTS-HD MA 5 1-CiNEPHiLES": null,
+    "Puss in Boots The Last Wish (2022) BluRay 1080p TrueHD Atmos 7 1 AVC REMUX-FraMeSToR": null,
+    "Resident Evil (2026) BluRay 1080p ReMuX AVC TrueHD Atmos 7 1-RFX": null,
+    "Sinners (2025)": {
+        "adult": false,
+        "backdrop_path": "/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+        "belongs_to_collection": null,
+        "budget": 95000000,
+        "genres": [
+            {
+                "id": 27,
+                "name": "Horror"
+            },
+            {
+                "id": 28,
+                "name": "Action"
+            },
+            {
+                "id": 53,
+                "name": "Thriller"
+            }
+        ],
+        "homepage": "https://www.sinnersmovie.com",
+        "id": 1233413,
+        "imdb_id": "tt31193180",
+        "origin_country": [
+            "US"
+        ],
+        "original_language": "en",
+        "original_title": "Sinners",
+        "overview": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "popularity": 24.6637,
+        "poster_path": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+        "production_companies": [
+            {
+                "id": 174,
+                "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+                "name": "Warner Bros. Pictures",
+                "origin_country": "US"
+            },
+            {
+                "id": 148495,
+                "logo_path": "/2fQRDickgp9vuDIxJTlDLEs7j0y.png",
+                "name": "Proximity Media",
+                "origin_country": "US"
+            },
+            {
+                "id": 216687,
+                "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+                "name": "Domain Entertainment",
+                "origin_country": "US"
+            }
+        ],
+        "production_countries": [
+            {
+                "iso_3166_1": "US",
+                "name": "United States"
+            }
+        ],
+        "release_date": "2025-04-16",
+        "revenue": 379749100,
+        "runtime": 138,
+        "softcore": false,
+        "spoken_languages": [
+            {
+                "english_name": "English",
+                "iso_639_1": "en",
+                "name": "English"
+            },
+            {
+                "english_name": "Chinese",
+                "iso_639_1": "zh",
+                "name": "\u6c49\u8bed"
+            },
+            {
+                "english_name": "Yoruba",
+                "iso_639_1": "yo",
+                "name": "\u00c8d\u00e8 Yor\u00f9b\u00e1"
+            }
+        ],
+        "status": "Released",
+        "tagline": "Dance with the devil.",
+        "title": "Sinners",
+        "video": false,
+        "vote_average": 7.525,
+        "vote_count": 5780
+    },
+    "Spider-Man Brand New Day (2026) 1080p BluRay REMUX AVC DTS-HD MA 5 1-d3g": null,
+    "The Banshees of Inisherin (2022) BluRay 1080p DTS-HD MA 5 1 AVC REMUX-FraMeSToR": null,
+    "The Invite (2026) BluRay 1080p TrueHD 5 1 AVC REMUX-FraMeSToR": null,
+    "The Odyssey (2026) HYBRID BluRay 1080p DDP Atmos 5 1 x264-BiTOR": null,
+    "The Worst Person in the World (2021) 1080p BluRay REMUX AVC DTS-HD MA 5 1-BLURANiUM": null,
+    "You Can See Everything (2026) REPACK2 1080p AMZN WEB-DL DDP5 1 Atmos H 264-CHORTLE": null
 }
